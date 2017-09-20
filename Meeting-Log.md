@@ -43,7 +43,7 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
-- Not applicable
+- 1a. Research
 ```
 ## Sprint 3
 ### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
@@ -76,7 +76,11 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
-- Not applicable
+2a. Create user input textbox
+3a. Give summarized output from the input text
+3b. Give summarized output using specified keywords
+4a. Create a user interface to type in keywords
+2b. Add functionally to upload .txt files
 ```
 ## Sprint 4
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
@@ -112,7 +116,10 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
-- Not applicable
+5a. Implement a RESTful server
+6a. Crawl through text and use algorithm to extract important words
+Sprint Tasks failed:
+4b. Create a user interface to output the related information
 ```
 ## Sprint 5 - 08/09/2017
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
