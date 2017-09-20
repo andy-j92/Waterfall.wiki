@@ -108,6 +108,7 @@ Planning:
 - change Deloitte logo to new logo
 - add functionality to create a summary by clicking on the keyword returned in keyword extraction
 - add file deletion in uploaded files
+- fix bug where files of any size look like they are being uploaded instantly
 - add spinner when running background processes
 - add support for large files
 ```
@@ -123,17 +124,30 @@ Review:
 ### 4 pm ~ 4:30 pm, 08/09/2017 at University. Attendees: Everyone
 ```
 Retrospectives: 
-- 
+- combined all functionalities together : GOOD
+- teamwork and communication has been good since the start of the project : GOOD
+- all members starting to become comfortable with Github : GOOD
+- most of the basic functionality complete : GOOD
+- not testing enough before moving tasks to done : BAD
+- test thoroughly before moving tasks to done : IMPROVEMENTS
 ```
 ## Sprint 6 - No meeting, due to Part 4 seminar
 ```
 Planning:  
+- following on from past sprint
 ```
 ```
 Review: 
+- pptx bug fixed and doc file type supported
+- added file deletion feature
+- added spinner to fix files looking like they are uploaded instantly and for other background tasks
+- added support for large files
 ```
 ```
 Retrospectives: 
+- slow down of progress due to most members working on Part 4 : BAD
+- other members still worked on their part : GOOD
+- non-part4 members kept the part4 members updated of their progress : GOOD
 ```
 ## Sprint 7 - 22/09/2017
 ```
