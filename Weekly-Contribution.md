@@ -83,7 +83,7 @@ Young Hyun (Andy) Jang (yjan021): Focused more on part4 as there was only 1 task
 
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOCX and PPTX.
 ## Week8 (Sprint 6)
-Seung Ho (Brian) Lee (slee559):
+Seung Ho (Brian) Lee (slee559): None due to Part 4 seminar
 
 Nipoon Patel (npat759):
 
