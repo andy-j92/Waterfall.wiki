@@ -27,7 +27,9 @@ Planning:
 ### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
-- Not applicable as only research was done.
+- decided to use python for backend
+- decided to use google natural language processing for keyword extraction
+- decided to use cheeryPy to run python based server
 ```
 ### 3:30 pm ~ 3:30 pm, 18/08/2017 at University. Attendees: Everyone
 ```
