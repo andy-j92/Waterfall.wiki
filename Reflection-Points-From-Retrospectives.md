@@ -12,4 +12,4 @@ Young Hyun (Andy) Jang (yjan021):
 
 Hao li Chen (hche767): Initially, I used the win32com library to deal with the doc/docx and ppt/pptx files which is only supported in the Windows. In order to make this project become more user-friendly, I used the python-docx and pptx to transfer files into txt which are supported in all the OS.
 
-Run Qin (rqin005): Research
+Run Qin (rqin005): 
