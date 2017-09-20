@@ -14,7 +14,10 @@ Review:
 Retrospectives:  
 - Not applicable
 ```
-
+```
+Sprint Tasks completed:  
+- Not applicable
+```
 ## Sprint 2
 ### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
