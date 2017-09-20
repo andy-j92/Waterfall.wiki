@@ -79,7 +79,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767): 
+Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOCX and PPTX.
 ## Week6
 Seung Ho (Brian) Lee (slee559):
 
@@ -93,6 +93,6 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767): Finding another library which is supported in Linux(server OS) to deal with DOC and PPT.
+Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOC and PPT.
 
 Run Qin (rqin005): Fixed bugs of file uploading on the Ubuntu system (because our server is Ubuntu based).
