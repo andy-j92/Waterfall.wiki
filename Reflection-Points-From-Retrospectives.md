@@ -1,6 +1,6 @@
 **Seung Ho (Brian) Lee (slee559):** Google's NLP did not give us accurate results, so I researched on alternatives.
 
-**Nipoon Patel (npat759):**
+**Nipoon Patel (npat759):** Being a Computer Systems Engineering student, I had very little experience with GitHub. I only knew how to pull and push. As I spent more time working in a group I learnt how to create new branches, resolve merge conflicts.
 
 **Kevin Lewis():**
 
