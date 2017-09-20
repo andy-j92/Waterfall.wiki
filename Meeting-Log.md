@@ -41,6 +41,10 @@ Retrospectives:
 - did not need to take a week to make the decision : BAD
 - need to get things done faster : IMPROVEMENT
 ```
+```
+Sprint Tasks completed:  
+- Not applicable
+```
 ## Sprint 3
 ### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
@@ -69,6 +73,10 @@ Retrospectives:
 - found out that not everyone was comfortable with using github : BAD
 - get more familiar with using Github : IMPROVEMENTS
 
+```
+```
+Sprint Tasks completed:  
+- Not applicable
 ```
 ## Sprint 4
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
@@ -101,6 +109,10 @@ Retrospectives:
 - some members still not familiar with using Github : BAD
 - need to work faster : IMPROVEMENTS
 - become familiar with Github : IMPROVEMENTS
+```
+```
+Sprint Tasks completed:  
+- Not applicable
 ```
 ## Sprint 5 - 08/09/2017
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
