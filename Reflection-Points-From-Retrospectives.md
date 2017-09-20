@@ -4,7 +4,7 @@
 
 **Kevin Lewis():**
 
-**Suhan Muppavaram(smup473):**Initially setting up the AWS server was troubling and slowed down progress because the first instance we made had trouble security issues as this was the first time I was using such a platform. However, as we progressed and I found out more about the inner workings, I felt more comfortable with the platform. Using GitHub from the command line on the cloud was also relatively difficult as I'd mainly used GUI version control. However, with more practice and guidance from the team, this became more straightforward. 
+**Suhan Muppavaram(smup473):** Initially setting up the AWS server was troubling and slowed down progress because the first instance we made had trouble security issues as this was the first time I was using such a platform. However, as we progressed and I found out more about the inner workings, I felt more comfortable with the platform. Using GitHub from the command line on the cloud was also relatively difficult as I'd mainly used GUI version control. However, with more practice and guidance from the team, this became more straightforward. 
 
 **Joel Jeevan (ajee773):** Initially I had used material Design’s buttons for the UI, but our client specifically wanted bootstrap buttons and an orange themed UI. I have implemented the orange themed UI which is also now fully responsive.
 
