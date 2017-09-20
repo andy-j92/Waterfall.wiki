@@ -12,7 +12,10 @@ Currently, we have completed 8 user stories.
 * #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeded, with the ability to delete if required.
 ## Acceptance Tests 
 ### Passed
+There are x passed user stories
 ### Failed
+There is one failed user story
+* #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF
 ## Actual Velocity vs Estimated Velocity
 ![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
 ## Current Progress
