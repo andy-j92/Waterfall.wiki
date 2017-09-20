@@ -116,10 +116,18 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+3c. Given keywords be able to pull a relavant blurb from the file
 5a. Implement a RESTful server
 6a. Crawl through text and use algorithm to extract important words
+7a Parse PPTX into text
+7a Parse DOCX into text
+7a Parse PDF into text
 Sprint Tasks failed:
 4b. Create a user interface to output the related information
+
+Sprint Tasks failed:
+7d. Convert uploaded PPT to PPTX to parse
+7e. Convert uploaded DOC to DOCX to parse
 ```
 ## Sprint 5 - 08/09/2017
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
@@ -155,6 +163,19 @@ Retrospectives:
 - not testing enough before moving tasks to done : BAD
 - test thoroughly before moving tasks to done : IMPROVEMENTS
 ```
+Sprint Tasks completed:  
+2c. Add functionally to upload .doc files
+2d. Add functionally to upload .pdf files
+2e. Add functionally to upload .ppt files
+4b. Create a user interface to output the related information
+4c. Search through multiple uploaded files from specided keywords
+5b. Host on the cloud
+5c. Allow user access from antwhere via internet
+7d. Convert uploaded PPT to PPTX to parse
+7e. Convert uploaded DOC to DOCX to parse
+
+```
+```
 ## Sprint 6 - No meeting, due to Part 4 seminar
 ```
 Planning:  
@@ -175,7 +196,12 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
-- Not applicable
+6b. Should accept any type of text encoding. E.g. utf-8, ascii
+6c. Show the user the top 5 keywords present
+8a. The file should upload upon submission
+8b. Add "little cross" funcationally to delete uploaded files
+8c. Add a spinner to let user know the file is being uploaded
+8d. Upon results, show the correspoind file name
 ```
 ## Sprint 7 - 22/09/2017
 ```
