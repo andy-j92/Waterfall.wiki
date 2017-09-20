@@ -166,6 +166,10 @@ Retrospectives:
 - other members still worked on their part : GOOD
 - non-part4 members kept the part4 members updated of their progress : GOOD
 ```
+```
+Sprint Tasks completed:  
+- Not applicable
+```
 ## Sprint 7 - 22/09/2017
 ```
 Planning:  
@@ -175,4 +179,7 @@ Review:
 ```
 ```
 Retrospectives: 
+```
+```
+Sprint Tasks completed:  
 ```
