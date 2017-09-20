@@ -12,7 +12,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767): Research
 
 Run Qin (rqin005): Research
 
@@ -29,7 +29,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767): File upload demo with different approaches such as using Flask library and Ajax[frontend].
 
 Run Qin (rqin005): Frontend for file upload demo with Bootstrap applied [this demo is only for testing file uploading function. The design might not be applied to our project]
 
@@ -46,7 +46,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767):Pair programming with Run with File upload demo and DOC and PPT files extracting function.
 
 Run Qin (rqin005): Pair programming with Lewis with File upload demo and PDF files extracting function.
 
@@ -63,7 +63,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767): Pair programming with Run on file content extraction of doc/docx and ppt/pptx format files.
 
 Run Qin (rqin005): Pair programming with Hao li Chen (hche767) on file content extraction of doc, docx and ppt format files
 ## Week5
@@ -79,7 +79,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767): 
 ## Week6
 Seung Ho (Brian) Lee (slee559):
 
@@ -93,6 +93,6 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021):
 
-Hao li Chen (hche767):
+Hao li Chen (hche767): Finding another library which is supported in Linux(server OS) to deal with DOC and PPT.
 
 Run Qin (rqin005): Fixed bugs of file uploading on the Ubuntu system (because our server is Ubuntu based).
