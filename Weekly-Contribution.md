@@ -7,7 +7,7 @@ Seung Ho (Brian) Lee (slee559): Research for libraries for summarization and NLP
 
 Nipoon Patel (npat759): Research.
 
-Kevin Lewis():
+Kevin Lewis(klew844): Research
 
 Suhan Muppavaram(smup473): Research on open source cloud technologies.
 
@@ -24,7 +24,7 @@ Seung Ho (Brian) Lee (slee559): implementation of summarization using pyteaser w
 
 Nipoon Patel (npat759): (Pair programmed with Suhan) Acquire customer details to create AWS account for their product.
 
-Kevin Lewis():
+Kevin Lewis(klew844):Decided to pair program with Joel to conceptualize the UI of each page needed for the web app. Also performed research on ways we can store files in the browser cache.
 
 Suhan Muppavaram(smup473): (pair programmed with Nipoon) Decided to use Amazon Web Services (AWS). Needed to set up account and create Ubuntu instance. 
 
@@ -41,11 +41,11 @@ Seung Ho (Brian) Lee (slee559): implemented keyword extraction feature using Goo
 
 Nipoon Patel (npat759): (Pair programmed with Suhan). Assisted Kevin and Joel with API calling in JavaScript. Implemented some JavaScript code.
 
-Kevin Lewis():
+Kevin Lewis(klew844):Pair programming with Joel to achieve the initial front end design and creating the summary results div. Also devised an approach for storing files in the browser session since databases are not involved. Tested this approach on sample files. Also applied Nipoon's API call approach on a sample file.
 
 Suhan Muppavaram(smup473): (pair programmed with Nipoon) AWS authentication problems were fixed. Re-created instance with different security file. Also made simple test server in cherrypy to test internet accessibility. 
 
-Joel Jeevan (ajee773): pair programming with Kevin Lewis to create basic front-end to display summary results. 
+Joel Jeevan (ajee773): pair programming with Kevin Lewis to create basic front-end to display summary results. Also applied Nipoon's API call approach on a sample file.
 
 Young Hyun (Andy) Jang (yjan021): modified pyteaser to provide shorter summary and implemented keyword extraction using TextRazor and Google's NLP with Brian.
 
@@ -58,7 +58,7 @@ Seung Ho (Brian) Lee (slee559): Modified the keywords format from TextRazor (pai
 
 Nipoon Patel (npat759): (Pair programmed with Suhan) Focussed on combining all the front-end work and placing on the cloud. Enabling Cherrypy support of HTML, CSS.
 
-Kevin Lewis():
+Kevin Lewis(klew844):Pair programming with Joel to display summaries when keywords are inputted into the GUI. Implemented session storage of uploaded files.
 
 Suhan Muppavaram(smup473): (pair programmed with Nipoon) Tried combining all work to date and launching on the cloud. Found and fixed major platform issues. Rewrote extraction code from docx to pptx to suit linux environment.
 
@@ -74,7 +74,7 @@ Seung Ho (Brian) Lee (slee559): No work done due to part 4 preparation
 
 Nipoon Patel (npat759):  (Pair programmed with Suhan) part 4 presentations.
 
-Kevin Lewis():
+Kevin Lewis(klew844):Pair programming with Joel to get for multiple file uploads. Worked on a solution to achieve the uploading of files which were very large and could not fit into the browser session storage. Also implemented mouseover events for uploaded file lists. Performed research on the various bootstrap loaders and spinners.
 
 Suhan Muppavaram(smup473): (pair programmed with Nipoon) Part 4 presentations.
 
@@ -88,7 +88,7 @@ Seung Ho (Brian) Lee (slee559): None due to Part 4 seminar
 
 Nipoon Patel (npat759): (Pair programmed with Suhan) Fixed dependency issues. 
 
-Kevin Lewis():
+Kevin Lewis(klew844):Pair programmed with Joel to add file deletion feature,bootsrap spinner when request is being processed, and generating summary using the extracted key words and implementing the client's requested theme to the UI. We also decided on a lightweight bootstrap spinner since the heavier ones were taking time to load and making the page slower.
 
 Suhan Muppavaram(smup473): (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.
 
