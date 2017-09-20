@@ -1,15 +1,16 @@
 # CV Analyzer 
 ## Introduction
-CV analyzer is a helpful tool to assess the capabilities of applicants for such attributes. We provide four core functionalities which are summarization, keyword search, keyword extraction, a summary based on the given keywords.
+CV analyzer is a useful tool for determining the best fitting applicants for a project. This is done by providing a short 
+ but informative summary of the applicants' CV using one of the three summarization methods:
+- Summarization (normal)
+- Summarization (based on keywords)
+- Keyword extraction 
 
-## Summarization
-This feature is the core functionality of our application. It summarizes the assigned texts by using the predefined keywords
+## Summarization (normal)
+A summary of a CV is produced by using the keywords analysed by Pyteaser library. This form of summarization provides an overall summary of a CV.
 
-## Keyword Search
-This feature finds summaries that contain the given keywords
+## Summarization (based on keywords)
+A summary of a CV is produced by using the set of keywords provided by the user. This form of summarization provides the ability to search for specific experiences or capabilities of the applicants. 
 
 ## Keyword Extraction
-We use natural language processing to extract keywords with their corresponding categories. For example, a keyword, Java would be categorized into a programming language.
-
-## Keyword Summarization
-We allow users to specify their own keywords to summarize the texts. This method is effective when the user of our application wants to quickly view a summary that is related to the given keywords.
+Natural language processing is used to extract keywords with their corresponding categories. For example, a keyword, Java would be categorized into a programming language. This provides an even simpler summary of the capabilities of the applicants.
