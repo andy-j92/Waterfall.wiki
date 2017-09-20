@@ -1,24 +1,27 @@
 # Weekly Sprint
-Date,     time,    venue,    attendees,    outcomes
+
 ## Sprint 1 
 ### 1 pm ~ 2 pm, 11/08/2017 on Skype. Attendees: Everyone
 ```
 Planning: More details on the project. 
 ```
 ```
-Review: First meeting, no retrospectives
+Review: Not applicable
 ```
 ```
-Retrospectives:  First meeting, no retrospectives
+Retrospectives:  Not applicable
 ```
 
-## Sprint 2 - 18/08/2017
+## Sprint 2
+### 2:30 pm ~ 2:30 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Planning:  
 ```
+### 2:30 pm ~ 2:30 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 ```
+### 2:30 pm ~ 2:30 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
 ```
@@ -52,7 +55,7 @@ Review:
 ```
 Retrospectives: 
 ```
-## Sprint 5 - 15/09/2017
+## Sprint 5 - No meeting, due to Part 4 seminar
 ```
 Planning:  
 ```
