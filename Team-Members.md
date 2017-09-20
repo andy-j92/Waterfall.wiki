@@ -1,6 +1,6 @@
 * Seung Ho (Brian) Lee
   * UPI: slee559
-  * GitHub Account: slee559
+  * GitHub Account: slee559 & Nysird
 * Nipoon Patel
   * UPI: npat759
   * GitHub Account: nipoonp
