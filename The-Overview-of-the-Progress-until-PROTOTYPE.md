@@ -1,5 +1,8 @@
 # Summary
 We are progressing at a steady pace as along with the expected velocity. There has been a spike due to the change in the client's requirements. <br />
+
+Trello Board link: https://trello.com/b/fpchDYkn/waterfall
+
 ## State of user stories
 Currently, we have completed 8 user stories.
 * #1. Research and decide on technology for the backend.
