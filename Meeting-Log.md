@@ -57,7 +57,7 @@ Review:
 - support for txt file type implemented
 - partially completely RESTful server 
 ```
-### 4:30 pm ~ 5 pm, 25/08/2017 at University. Attendees: Everyone
+### 4 pm ~ 4:30  pm, 25/08/2017 at University. Attendees: Everyone
 ```
 Retrospectives:
 - completed most of the assigned tasks : GOOD
@@ -87,7 +87,7 @@ Review:
 - single file uploading possible
 
 ```
-### 2 pm ~ 2:30 pm, 01/09/2017 at Deloitte. Attendees: Everyone
+### 2 pm ~ 2:30 pm, 01/09/2017 at University. Attendees: Everyone
 ```
 Retrospectives: 
 - got lots of tasks done : GOOD
@@ -101,14 +101,29 @@ Retrospectives:
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
 ```
 Planning:  
+- fix non-ascii char showing up in result
+- fix pptx bug and implement doc file type
+- format the keyword extraction results
+- make UI responsive and fix textbox overflow bug
+- change Deloitte logo to new logo
+- add functionality to create a summary by clicking on the keyword returned in keyword extraction
+- add file deletion in uploaded files
+- add spinner when running background processes
+- add support for large files
 ```
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
+- top 5 keyword analysis complete
+- ppt and pptx file types support implemented
+- successfully hosted server on the cloud
+- multiple file uploading and processing implemented
+- front-end implemented bootstap design
 ```
-### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
+### 4 pm ~ 4:30 pm, 08/09/2017 at University. Attendees: Everyone
 ```
 Retrospectives: 
+- 
 ```
 ## Sprint 6 - No meeting, due to Part 4 seminar
 ```
