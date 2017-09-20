@@ -8,7 +8,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773):Research
 
 Young Hyun (Andy) Jang (yjan021):
 
@@ -25,7 +25,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773):Pair programming with Kevin Lewis to store a summary in the cache and display it to the user.
 
 Young Hyun (Andy) Jang (yjan021):
 
@@ -42,7 +42,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773): pair programming with Kevin Lewis to implement creation of a new summary base on key words. 
 
 Young Hyun (Andy) Jang (yjan021):
 
@@ -59,7 +59,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773): pair programming with Kevin Lewis to Implement a User interface for the project.
 
 Young Hyun (Andy) Jang (yjan021):
 
@@ -75,7 +75,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773):Pair programming with Kevin to format the raw extracted keyword data from pyteaser and allow the user to define a new search by clicking on the extracted keywords.
 
 Young Hyun (Andy) Jang (yjan021):
 
@@ -89,7 +89,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773):Pair programming with Kevin Lewis to redesign the UI into a specified theme by the client and make it responsive.
 
 Young Hyun (Andy) Jang (yjan021):
 
