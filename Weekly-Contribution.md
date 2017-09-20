@@ -4,11 +4,11 @@
 ## Week3 (Sprint 1)
 Seung Ho (Brian) Lee (slee559): Research for libraries for summarization and NLP
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759): Research.
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): Research on open source cloud technologies.
 
 Joel Jeevan (ajee773):Research
 
@@ -25,7 +25,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Decided to use Amazon Web Services (AWS). Needed to set up account and create Ubuntu instance. 
 
 Joel Jeevan (ajee773):Decided to pair programming with Kevin Lewis to conceptualize the UI of each page needed for the web app. 
 
@@ -42,7 +42,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) AWS authentication problems were fixed. Re-created instance with different security file. Also made simple test server in cherrypy to test internet accessibility. 
 
 Joel Jeevan (ajee773): pair programming with Kevin Lewis to create basic front-end to display summary results. 
 
@@ -59,7 +59,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Tried combining all work to date and launching on the cloud. Found and fixed major platform issues. Rewrote extraction code from docx to pptx to suit linux environment.
 
 Joel Jeevan (ajee773): pair programming with Kevin Lewis to display summaries when keywords are inputed into the GUI.
 
@@ -75,7 +75,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Part 4 presentations.
 
 Joel Jeevan (ajee773):Pair programming with Kevin to get multiple file uploading and processing and implement responsive bootstrap design.
 
@@ -89,7 +89,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis():
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.
 
 Joel Jeevan (ajee773):Pair programming with Kevin to add file deletion feature,spinner,summary through extracted key words and implementing the client's requested theme to the UI.
 
