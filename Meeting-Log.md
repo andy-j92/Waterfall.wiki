@@ -29,7 +29,7 @@ Planning:
 Review: 
 - Not applicable as only research was done.
 ```
-### 3:30 pm ~ 4 pm, 18/08/2017 at University. Attendees: Everyone
+### 3:30 pm ~ 3:30 pm, 18/08/2017 at University. Attendees: Everyone
 ```
 Retrospectives: 
 - group discussion to decide on the technology to be used : GOOD
