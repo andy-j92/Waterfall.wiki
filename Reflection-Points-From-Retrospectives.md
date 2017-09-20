@@ -1,4 +1,4 @@
-**Seung Ho (Brian) Lee (slee559):** 
+**Seung Ho (Brian) Lee (slee559):** Google's NLP did not give us accurate results, so I researched on alternatives.
 
 **Nipoon Patel (npat759):**
 
@@ -8,7 +8,7 @@
 
 **Joel Jeevan (ajee773):** Initially I had used material Design’s buttons for the UI, but our client specifically wanted bootstrap buttons and an orange themed UI. I have implemented the orange themed UI which is also responsive.
 
-**Young Hyun (Andy) Jang (yjan021):** Our project began at a slow pace and some tasks were taking significantly longer than expected estimate but it wasn't due to the difficulty of the tasks but the commitment towards to project. Since, the task was one of the main required functionalities, I made a decision to talk to the members assigned to the task to give them a little push. As I was comfortable with using git, I time to time helped out other members on using git and gave them bits of advice. Sometimes, I was one of the causes of slow development, so I tried to be more committed towards  the project.
+**Young Hyun (Andy) Jang (yjan021):** Our project began at a slow pace and some tasks were taking significantly longer than expected estimate but it wasn't due to the difficulty of the tasks but the commitment towards to project. Since, the task was one of the main required functionalities, I made a decision to talk to the members assigned to the task to give them a little push. As I was comfortable with using git, I time to time helped out other members on using git and gave them bits of advice. Sometimes, I was one of the causes of slow development, so I tried to be more committed towards the project.
 
 **Hao li Chen (hche767):** Initially, I used the win32com library to deal with the doc/docx and ppt/pptx files which is only supported in the Windows. In order to make this project become more user-friendly, I used the python-docx and pptx to transfer files into txt which are supported in all the OS.
 
