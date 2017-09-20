@@ -178,6 +178,7 @@ Sprint Tasks completed:
 ```
 ## Sprint 6 - No meeting, due to Part 4 seminar
 ```
+```
 Planning:  
 - following on from past sprint
 ```
