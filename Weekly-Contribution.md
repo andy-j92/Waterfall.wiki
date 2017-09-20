@@ -25,7 +25,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):Pair programming with Kevin Lewis to store a summary in the cache and display it to the user.
+Joel Jeevan (ajee773):Decided to Pair programming with Kevin Lewis to conceptualize the UI of each page needed for the web app. 
 
 Young Hyun (Andy) Jang (yjan021): implemented normal summarization using pyteaser with Brian (pair programming)
 
@@ -42,7 +42,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): pair programming with Kevin Lewis to implement creation of a new summary base on key words. 
+Joel Jeevan (ajee773): pair programming with Kevin Lewis to create basic front-end to display summary results. 
 
 Young Hyun (Andy) Jang (yjan021): modified pyteaser to provide shorter summary and implemented keyword extraction using TextRazor with Brian.
 
