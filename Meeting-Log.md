@@ -30,7 +30,7 @@ Retrospectives: Research for technologies
 ## Sprint 3 - 25/08/2017
 ### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
-Planning:  Research libraries to extract text from pdf, doc, docx and ppt
+Planning:  Summarize contents and summarize contents  by keyworks. Research libraries to extract text from pdf, doc, docx and ppt. 
 ```
 ### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
