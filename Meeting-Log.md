@@ -24,7 +24,7 @@ Planning:
 - implement the functionality to extract text from txt, pdf, and docx file types
 - implement a RESTful server
 ```
-### 3 pm ~ 3:30 pm, 18/08/2017 at Deloitte. Attendees: Everyone
+### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 - Not applicable as only research was done.
@@ -43,11 +43,13 @@ Planning:
 - make adjustments on Summarizing function to give a shorter summary  
 - Research for Natural Language processing technologies that can be used for keyword extraction
 - decide and use the technology to extract keywords
+- implement summarization with provided keywords
 - continue implementing the support for txt, docx, pdf file types
 - continue working on the front-end for improvement
 - continue working on implementing RESTful server
+- implement file uploading function
 ```
-### 4 pm ~ 4:30 pm, 25/08/2017 at Deloitte. Attendees: Everyone
+### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 - basic front-end was completed
@@ -66,20 +68,36 @@ Retrospectives:
 ## Sprint 4
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
-Planning:  Apply bootstrap template to the project. Work on doc, docx and ppt format files.
+Planning:
+- analyse the keyword categories and show top 5 categories associated keywords
+- implement bootstrap on front-end design
+- add ppt, pptx file type support
+- host the web application on cloud
+- support multiple file uploading and processing
 ```
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
-Review: Applied pyteaser to summarize contents and google API to summarize contents by keywords.
-Frontend updated
-Applied pdfminer to extract content from PDF.
+Review: 
+- front-end improved but not up to client standards
+- made normal summarization shorter
+- implemented summarization using the user provided keywords
+- found TextRazor for keyword extraction and implemented keyword extraction
+- implemented support for txt, pdf, docx file types
+- finished creating RESTful server
+- single file uploading possible
 
 ```
-### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
+### 2 pm ~ 2:30 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
+- got lots of tasks done : GOOD
+- took longer than necessary to implement 3 file type support : BAD
+- overall progress told to be slow : BAD
+- some members still not familiar with using Github : BAD
+- need to work faster : IMPROVEMENTS
+- become familiar with Github : IMPROVEMENTS
 ```
-## Sprint 4 - 08/09/2017
+## Sprint 5 - 08/09/2017
 ### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
 ```
 Planning:  
@@ -92,7 +110,7 @@ Review:
 ```
 Retrospectives: 
 ```
-## Sprint 5 - No meeting, due to Part 4 seminar
+## Sprint 6 - No meeting, due to Part 4 seminar
 ```
 Planning:  
 ```
@@ -102,7 +120,7 @@ Review:
 ```
 Retrospectives: 
 ```
-## Sprint 6 - 22/09/2017
+## Sprint 7 - 22/09/2017
 ```
 Planning:  
 ```
