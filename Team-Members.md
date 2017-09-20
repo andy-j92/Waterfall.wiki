@@ -5,7 +5,7 @@
   * UPI: npat759
   * GitHub Account: nipoonp
 * Kevin Lewis
-  * UPI: kl0756
+  * UPI: 
   * GitHub Account: kevin0756
 * Suhan Muppavaram
   * UPI: smup473
