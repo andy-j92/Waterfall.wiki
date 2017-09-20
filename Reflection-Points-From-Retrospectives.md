@@ -1,6 +1,6 @@
 **Seung Ho (Brian) Lee (slee559):** Google's NLP did not give us accurate results, so I researched on alternatives.
 
-**Nipoon Patel (npat759):** 
+**Nipoon Patel (npat759):** In this project we are doing peer programming. Initially, my partner and I were not meeting face-to-face often, this resulted in our progress to be slow as we were facing similar problems individually. We decided to meet more often and this allowed us to help each solve problems together, and as a result be more productive.
 
 **Kevin Lewis():**
 
