@@ -89,7 +89,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):Pair programming with Kevin Lewis to redesign the UI into a specified theme by the client and make it responsive.
+Joel Jeevan (ajee773):Pair programming with Kevin to add file deletion feature,spinner,summary through extracted key words and implementing the client's requested theme to the UI.
 
 Young Hyun (Andy) Jang (yjan021): None due to Part4.
 
