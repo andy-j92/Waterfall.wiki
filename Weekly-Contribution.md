@@ -10,7 +10,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773):Research
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): Research for potential backend language and other useful technology.
 
 Hao li Chen (hche767): Research
 
@@ -27,7 +27,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773):Pair programming with Kevin Lewis to store a summary in the cache and display it to the user.
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): implemented normal summarization using pyteaser with Brian (pair programming)
 
 Hao li Chen (hche767): File upload demo with different approaches such as using Flask library and Ajax[frontend].
 
@@ -44,7 +44,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773): pair programming with Kevin Lewis to implement creation of a new summary base on key words. 
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): modified pyteaser to provide shorter summary and implemented keyword extraction using TextRazor with Brian.
 
 Hao li Chen (hche767):Pair programming with Run with File upload demo and DOC and PPT files extracting function.
 
@@ -61,7 +61,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773): pair programming with Kevin Lewis to Implement a User interface for the project.
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): analysed the keywords extracted from TextRazor with Brian.
 
 Hao li Chen (hche767): Pair programming with Run on file content extraction of doc/docx and ppt/pptx format files.
 
@@ -77,7 +77,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773):Pair programming with Kevin to format the raw extracted keyword data from pyteaser and allow the user to define a new search by clicking on the extracted keywords.
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): Focused more on part4 as there was only 1 task assignment to me for a 2 week sprint.
 
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOCX and PPTX.
 ## Week6
@@ -91,7 +91,7 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773):Pair programming with Kevin Lewis to redesign the UI into a specified theme by the client and make it responsive.
 
-Young Hyun (Andy) Jang (yjan021):
+Young Hyun (Andy) Jang (yjan021): None due to Part4.
 
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOC and PPT.
 
