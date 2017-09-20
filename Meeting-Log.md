@@ -18,11 +18,9 @@ Retrospectives:  Not applicable
 Planning:  Use CherryPy(python) for backend. HTML5, CSS3, JS(jQuery) for front end
 [Angular or React would not be necessary for front end]
 ```
-### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 ```
-### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
 ```
@@ -31,11 +29,9 @@ Retrospectives:
 ```
 Planning:  
 ```
-### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 ```
-### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
 ```
@@ -44,11 +40,9 @@ Retrospectives:
 ```
 Planning:  
 ```
-### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 ```
-### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
 ```
@@ -57,11 +51,9 @@ Retrospectives:
 ```
 Planning:  
 ```
-### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
 ```
 Review: 
 ```
-### 3 pm ~ 4 pm, 08/09/2017 at Deloitte. Attendees: Everyone
 ```
 Retrospectives: 
 ```
