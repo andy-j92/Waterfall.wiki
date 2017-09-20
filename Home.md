@@ -10,6 +10,10 @@ Currently, we have completed 8 user stories.
 * #6. As a user, I want to be able to extract keywords from a text file and rank the most releveant keywords, so that I can see simple list of an individual’s capabilities.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
 * #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeded, with the ability to delete if required.
-
-![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/trello_prototype.png)
+## Acceptance Tests 
+### Passed
+### Failed
+## Actual Velocity vs Estimated Velocity
 ![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
+## Current Progress
+![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/trello_prototype.png)
