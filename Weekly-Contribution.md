@@ -21,7 +21,7 @@ Run Qin (rqin005): Research
 ## Week4 (Sprint 2)
 Seung Ho (Brian) Lee (slee559): implementation of summarization using pyteaser with Andy (pair programming)
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759): (Pair programmed with Suhan) Acquire customer details to create AWS account for their product.
 
 Kevin Lewis():
 
@@ -38,7 +38,7 @@ Run Qin (rqin005): Frontend for file upload demo with Bootstrap applied [this de
 ## Week5 (Sprint 3)
 Seung Ho (Brian) Lee (slee559): implemented keyword extraction feature using Google's NLP (pair programming with Andy)
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759): (Pair programmed with Suhan). Assisted Kevin and Joel with API calling in JavaScript. Implemented some JavaScript code.
 
 Kevin Lewis():
 
@@ -55,7 +55,7 @@ Run Qin (rqin005): Pair programming with Lewis with File upload demo and PDF fil
 ## Week6 (Sprint 4)
 Seung Ho (Brian) Lee (slee559): Modified the keywords format from TextRazor (pair programming with Andy)
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759): (Pair programmed with Suhan) Focussed on combining all the front-end work and placing on the cloud. Enabling Cherrypy support of HTML, CSS.
 
 Kevin Lewis():
 
@@ -71,7 +71,7 @@ Run Qin (rqin005): Pair programming with Hao li Chen (hche767) on file content e
 ## Week7 (Sprint 5)
 Seung Ho (Brian) Lee (slee559): No work done due to part 4 preparation
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759):  (Pair programmed with Suhan) part 4 presentations.
 
 Kevin Lewis():
 
@@ -85,7 +85,7 @@ Hao li Chen (hche767): Using another library which is supported in Linux(server 
 ## Week8 (Sprint 6)
 Seung Ho (Brian) Lee (slee559): None due to Part 4 seminar
 
-Nipoon Patel (npat759):
+Nipoon Patel (npat759): (Pair programmed with Suhan) Fixed dependency issues. 
 
 Kevin Lewis():
 
