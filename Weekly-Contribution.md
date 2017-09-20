@@ -1,6 +1,8 @@
 # Weekly Contributions
-## Week1
-Seung Ho (Brian) Lee (slee559):
+## Week1 - Not applicable
+## Week2 - Not applicable
+## Week3 (Sprint 1)
+Seung Ho (Brian) Lee (slee559): Research for libraries for summarization and NLP
 
 Nipoon Patel (npat759):
 
@@ -16,8 +18,8 @@ Hao li Chen (hche767): Research
 
 Run Qin (rqin005): Research
 
-## Week2
-Seung Ho (Brian) Lee (slee559):
+## Week4 (Sprint 2)
+Seung Ho (Brian) Lee (slee559): implementation of summarization using pyteaser with Andy (pair programming)
 
 Nipoon Patel (npat759):
 
@@ -33,8 +35,8 @@ Hao li Chen (hche767): File upload demo with different approaches such as using 
 
 Run Qin (rqin005): Frontend for file upload demo with Bootstrap applied [this demo is only for testing file uploading function. The design might not be applied to our project]
 
-## Week3
-Seung Ho (Brian) Lee (slee559):
+## Week5 (Sprint 3)
+Seung Ho (Brian) Lee (slee559): implemented keyword extraction feature using Google's NLP (pair programming with Andy)
 
 Nipoon Patel (npat759):
 
@@ -44,14 +46,14 @@ Suhan Muppavaram(smup473):
 
 Joel Jeevan (ajee773): pair programming with Kevin Lewis to create basic front-end to display summary results. 
 
-Young Hyun (Andy) Jang (yjan021): modified pyteaser to provide shorter summary and implemented keyword extraction using TextRazor with Brian.
+Young Hyun (Andy) Jang (yjan021): modified pyteaser to provide shorter summary and implemented keyword extraction using TextRazor and Google's NLP with Brian.
 
 Hao li Chen (hche767):Pair programming with Run with File upload demo and DOC and PPT files extracting function.
 
 Run Qin (rqin005): Pair programming with Lewis with File upload demo and PDF files extracting function.
 
-## Week4
-Seung Ho (Brian) Lee (slee559):
+## Week6 (Sprint 4)
+Seung Ho (Brian) Lee (slee559): Modified the keywords format from TextRazor (pair programming with Andy)
 
 Nipoon Patel (npat759):
 
@@ -66,8 +68,8 @@ Young Hyun (Andy) Jang (yjan021): analysed the keywords extracted from TextRazor
 Hao li Chen (hche767): Pair programming with Run on file content extraction of doc/docx and ppt/pptx format files.
 
 Run Qin (rqin005): Pair programming with Hao li Chen (hche767) on file content extraction of doc, docx and ppt format files
-## Week5
-Seung Ho (Brian) Lee (slee559):
+## Week7 (Sprint 5)
+Seung Ho (Brian) Lee (slee559): No work done due to part 4 preparation
 
 Nipoon Patel (npat759):
 
@@ -80,7 +82,7 @@ Joel Jeevan (ajee773):Pair programming with Kevin to get multiple file uploading
 Young Hyun (Andy) Jang (yjan021): Focused more on part4 as there was only 1 task assignment to me for a 2 week sprint.
 
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOCX and PPTX.
-## Week6
+## Week8 (Sprint 6)
 Seung Ho (Brian) Lee (slee559):
 
 Nipoon Patel (npat759):
