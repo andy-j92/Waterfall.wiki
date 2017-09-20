@@ -163,6 +163,7 @@ Retrospectives:
 - not testing enough before moving tasks to done : BAD
 - test thoroughly before moving tasks to done : IMPROVEMENTS
 ```
+```
 Sprint Tasks completed:  
 2c. Add functionally to upload .doc files
 2d. Add functionally to upload .pdf files
@@ -173,7 +174,6 @@ Sprint Tasks completed:
 5c. Allow user access from antwhere via internet
 7d. Convert uploaded PPT to PPTX to parse
 7e. Convert uploaded DOC to DOCX to parse
-
 ```
 ```
 ## Sprint 6 - No meeting, due to Part 4 seminar
