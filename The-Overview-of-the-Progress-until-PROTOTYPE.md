@@ -7,14 +7,14 @@ Currently, we have completed 8 user stories.
 * #3. As a user, I want to be able to summarize text files, so that I can efficiently decide whether certain people are suitable for a specific role.
 * #4. As a user, I want to be able to specify keywords to retrieve the information related to the keywords(from all uploaded files), so that I can reduce searching time.
 * #5. As a user, I want to be able to use the functionality online, so that I can use it on the go.
-* #6. As a user, I want to be able to extract keywords from a text file and rank the most releveant keywords, so that I can see simple list of an individual’s capabilities.
+* #6. As a user, I want to be able to extract keywords from a text file and rank the most relevant keywords, so that I can see a simple list of an individual’s capabilities.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
-* #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeded, with the ability to delete if required.
+* #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeeded, with the ability to delete if required.
 ## Acceptance Tests 
 ### Passed
-We have 8 user stories that are passed as shown above, the completed user stories
+We have 8 user stories that are passed, as shown above, the completed user stories
 ### Failed
-We have 2 user stories that have failed to meet the story's specific requirements
+We have 2 user stories that have failed to meet the story's specific requirements. There were some subtasks in these user stories which passed in the first iteration. However, there were others which failed and had to be tested again in the following iteration. These were tested again and have passed before the prototype was due.
 * #4. As a user, I want to be able to specify keywords to retrieve the information related to the keywords(from all uploaded files), so that I can reduce searching time.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
 ## Actual Velocity vs Estimated Velocity
