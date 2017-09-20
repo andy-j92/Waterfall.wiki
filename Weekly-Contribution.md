@@ -59,7 +59,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): pair programming with Kevin Lewis to Implement a User interface for the project.
+Joel Jeevan (ajee773): pair programming with Kevin Lewis to display summaries when keywords are inputed into the GUI.
 
 Young Hyun (Andy) Jang (yjan021): analysed the keywords extracted from TextRazor with Brian.
 
@@ -75,7 +75,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):Pair programming with Kevin to format the raw extracted keyword data from pyteaser and allow the user to define a new search by clicking on the extracted keywords.
+Joel Jeevan (ajee773):Pair programming with Kevin to get multiple file uploading and processing and implement responsive bootstrap design.
 
 Young Hyun (Andy) Jang (yjan021): Focused more on part4 as there was only 1 task assignment to me for a 2 week sprint.
 
