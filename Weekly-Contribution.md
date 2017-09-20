@@ -25,7 +25,7 @@ Kevin Lewis():
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):Decided to Pair programming with Kevin Lewis to conceptualize the UI of each page needed for the web app. 
+Joel Jeevan (ajee773):Decided to pair programming with Kevin Lewis to conceptualize the UI of each page needed for the web app. 
 
 Young Hyun (Andy) Jang (yjan021): implemented normal summarization using pyteaser with Brian (pair programming)
 
