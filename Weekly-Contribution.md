@@ -1,6 +1,7 @@
 # Weekly Contributions
 ## Week1
 Seung Ho (Brian) Lee (slee559):
+
 Nipoon Patel (npat759):
 Kevin Lewis():
 Suhan Muppavaram(smup473):
