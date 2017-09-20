@@ -39,12 +39,12 @@ Review: Simple and clean web pages design
 ```
 ### 3 pm ~ 4 pm, 25/08/2017 at Deloitte. Attendees: Everyone
 ```
-Retrospectives: Designed home page and cv upload page. Applied html and css code to these pages
+Retrospectives: Designed home page and cv upload page. Applied html and css code to these pages.
 ```
 ## Sprint 4 - 01/09/2017
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
-Planning:  Apply bootstrap to the project. Work on doc, docx and ppt format files.
+Planning:  Apply bootstrap template to the project. Work on doc, docx and ppt format files.
 ```
 ### 1 pm ~ 2 pm, 01/09/2017 at Deloitte. Attendees: Everyone
 ```
