@@ -4,6 +4,12 @@ We are progressing at a steady pace as along with the expected velocity. There h
 Currently, we have completed 8 user stories.
 * #1. Research and decide on technology for the backend.
 * #2. As a user, I want to be able to upload a file containing text, so that I can get a summarized version.
+* #3. As a user, I want to be able to summarize text files, so that I can efficiently decide whether certain people are suitable for a specific role.
+* #4. As a user, I want to be able to specify keywords to retrieve the information related to the keywords(from all uploaded files), so that I can reduce searching time.
+* #5. As a user, I want to be able to use the functionality online, so that I can use it on the go.
+* #6. As a user, I want to be able to extract keywords from a text file and rank the most releveant keywords, so that I can see simple list of an individual’s capabilities.
+* #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
+* #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeded, with the ability to delete if required.
 
 ![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/trello_prototype.png)
 ![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
