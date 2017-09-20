@@ -2,6 +2,7 @@
 ## Week1 - Not applicable
 ## Week2 - Not applicable
 ## Week3 (Sprint 1)
+Note* 50-50 contributions were made in pair programming practices.
 Seung Ho (Brian) Lee (slee559): Research for libraries for summarization and NLP
 
 Nipoon Patel (npat759): Research.
