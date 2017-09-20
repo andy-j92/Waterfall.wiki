@@ -1,3 +1,2 @@
 Welcome to the Waterfall wiki!
-
-![](file:///Users/brian/Pictures/burn.png)
+![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
