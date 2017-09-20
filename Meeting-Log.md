@@ -3,7 +3,7 @@
 ## Sprint 1 
 ### 1 pm ~ 2 pm, 11/08/2017 on Skype. Attendees: Everyone
 ```
-Planning: More details on the project. 
+Planning: Research and decide on technology for the backend
 ```
 ```
 Review: Not applicable
@@ -15,7 +15,8 @@ Retrospectives:  Not applicable
 ## Sprint 2
 ### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
-Planning:  
+Planning:  Use CherryPy(python) for backend. HTML5, CSS3, JS(jQuery) for front end
+[Angular or React would not be necessary for front end]
 ```
 ### 2 pm ~ 3 pm, 18/08/2017 at Deloitte. Attendees: Everyone
 ```
