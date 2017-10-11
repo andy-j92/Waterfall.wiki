@@ -99,12 +99,12 @@ Note* 50-50 contributions were made in pair programming practices.
 ## Week11 (Sprint 9) - System's week
 |Name| Contribution|
 |----------|:-------------|
-|Seung Ho (Brian) Lee (slee559) | No contribution this sprint due to System's week.|
+|Seung Ho (Brian) Lee (slee559) | No contribution in this sprint due to System's week.|
 |Nipoon Patel (npat759) | |
 |Kevin Lewis (klew844) | |
-|Suhan Muppavaram (smup473) | No contribution this sprint due to System's week. Made sure cloud server was running for the client to check.|
-|Joel Jeevan (ajee773) | No contribution this sprint due to System's week.|
-|Young Hyun (Andy) Jang (yjan021) | No contribution this sprint due to System's week.| 
+|Suhan Muppavaram (smup473) | No contribution in this sprint due to System's week. Made sure cloud server was running for the client to check.|
+|Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
+|Young Hyun (Andy) Jang (yjan021) | No contribution in this sprint due to System's week.| 
 |Hao li Chen (hche767) | Pair programming with Run modifying summary result format.|
 |Run Qin (rqin005) | |
 
