@@ -1,18 +1,9 @@
 |Name| UPI| GitHub Account
 |----------|:----------|:----------|
-
-* **Seung Ho (Brian) Lee**
-  * UPI: slee559
-  * GitHub Account: slee559 & Nysird
-* **Nipoon Patel**
-  * UPI: npat759
-  * GitHub Account: nipoonp
-* **Kevin Lewis**
-  * UPI: klew844
-  * GitHub Account: kevin0756
-* **Suhan Muppavaram**
-  * UPI: smup473
-  * GitHub Account: Suhan777
+|Seung Ho (Brian) Lee | UPI: slee559 | GitHub Account: slee559 & Nysird|
+|Nipoon Patel | UPI: npat759 | GitHub Account: nipoonp|
+|Kevin Lewis | UPI: klew844 | GitHub Account: kevin0756|
+|Suhan Muppavaram | UPI: smup473 | GitHub Account: Suhan777|
 * **Joel Jeevan**
   * UPI: ajee773
   * GitHub Account: xlr82speed
