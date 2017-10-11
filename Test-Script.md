@@ -1,10 +1,17 @@
+# Features Tested
 tests.py in Server folder tests our features.
 ```
-File upload
+Text extraction from various file types including doc, docx, pdf, ppt, and pptx
 ```
+
 ```
-Normal Summarization
+Summarization (normal)
 ```
+
 ```
-Keyword Summarization
+Summarization (based on keywords)
+```
+
+```
+Keyword extraction is omitted as it is a web service from textrazor
 ```
