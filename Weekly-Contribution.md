@@ -116,6 +116,6 @@ Note* 50-50 contributions were made in pair programming practices.
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | Added highlighting to keyword search. Added highlighting to the extracted keyword search. Optimised uploading code to remove the nested loop and improve performance.|
 |Joel Jeevan (ajee773) | Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.|
-|Young Hyun (Andy) Jang (yjan021) | |
+|Young Hyun (Andy) Jang (yjan021) | | Mainly acted as a tester finding bugs and fixing them. Added feature where Summarize and Extract Buttons are hidden when no files are uploaded. Refined keyword extraction output and improved readability. Added filename on the Keyword Extraction page. 
 |Hao li Chen (hche767) | Pair Programming with Run developing new UI.| 
 |Run Qin (rqin005) | |
