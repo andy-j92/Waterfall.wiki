@@ -19,7 +19,7 @@ We had 13 user stories.
 * #6. As a user, I want to be able to extract keywords from a text file and rank the most relevant keywords, so that I can see a simple list of an individual’s capabilities.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
 * #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeeded, with the ability to delete if required.
-* #9. Improve the front-end design.
+* #9. As a user I want the summaries to be easy to read and know the status when I upload a file, so that I can be confident when I use the system.
 * #10. Keyword split and clicking will link to summary result on that file
 * #11 Bug Fixes
 * #12. Improve performance
