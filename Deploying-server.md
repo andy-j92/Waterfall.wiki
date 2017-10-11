@@ -1,4 +1,4 @@
-	Amazon Web Services
+# Amazon Web Services
 ===========================
 
 Note* The cloud computer is running an Ubunutu 14.04 instance. 
@@ -14,3 +14,6 @@ Note* The cloud computer is running an Ubunutu 14.04 instance.
 7. Execute "ctrl+c" to terminate server.
 8. If there are permission errors, make sure that the permission for the file is set to
 	- chmod 600 WebClient1.pem
+
+# Local Service
+===========================
