@@ -21,6 +21,13 @@ A summary of a CV is produced by using the set of keywords provided by the user.
 ## Keyword Extraction
 Natural language processing is used to extract keywords with their corresponding categories. For example, a keyword, Java would be categorised into a programming language. This provides an even simpler summary of the capabilities of the applicants.
 
+## Other researched text extraction tools
+There were multiple other extraction tools researched to make the output summary better. These can be found in the links below. 
+https://github.com/assafelovic/nlp_url_summarizer
+https://github.com/giorgosera/pythia/blob/dev/analysis/summarization/summarization.py
+
+Many of the above tools were tested using python and proved to work well. But there was a major problem which prevented us from using them. We required a tool which made summaries based on the keywords we passed in.
+
 ## Links To Wiki
  
 [**##Prototype Release**](https://github.com/andy-j92/Waterfall/tree/Prototype)
