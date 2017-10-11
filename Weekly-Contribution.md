@@ -1,23 +1,19 @@
 # Weekly Contributions
+Note* 50-50 contributions were made in pair programming practices.
 ## Week1 - Not applicable
 ## Week2 - Not applicable
 ## Week3 (Sprint 1)
-Note* 50-50 contributions were made in pair programming practices.
-Seung Ho (Brian) Lee (slee559): Research for libraries for summarization and NLP
 
-Nipoon Patel (npat759): Research.
-
-Kevin Lewis(klew844): Research
-
-Suhan Muppavaram(smup473): Research on open source cloud technologies.
-
-Joel Jeevan (ajee773):Research
-
-Young Hyun (Andy) Jang (yjan021): Research for potential backend language and other useful technology.
-
-Hao li Chen (hche767): Research
-
-Run Qin (rqin005): Research
+|Name| Contribution|
+|----------|:-------------|
+|Seung Ho (Brian) Lee (slee559) | Research for libraries for summarization and NLP.|
+|Nipoon Patel (npat759) | Research.|
+|Kevin Lewis(klew844) | Research.|
+|Suhan Muppavaram(smup473) | Research on open source cloud technologies.|
+|Joel Jeevan (ajee773) | Research.|
+|Young Hyun (Andy) Jang (yjan021) | Research for potential backend language and other useful technology.|
+|Hao li Chen (hche767) | Research.|
+|Run Qin (rqin005) | Research.|
 
 ## Week4 (Sprint 2)
 Seung Ho (Brian) Lee (slee559): implementation of summarization using pyteaser with Andy (pair programming)
