@@ -175,9 +175,9 @@ Sprint Tasks completed:
 7d. Convert uploaded PPT to PPTX to parse
 7e. Convert uploaded DOC to DOCX to parse
 ```
-```
+
 ## Sprint 6 - No meeting, due to Part 4 seminar
-```
+
 ```
 Planning:  
 - following on from past sprint
