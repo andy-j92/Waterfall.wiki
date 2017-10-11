@@ -82,7 +82,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) | Pair programming with Kevin to refine the file deletion feature,spinner,summary through extracted key words and implementing them to client's requested UI theme|
 |Young Hyun (Andy) Jang (yjan021) | Applied styling on keyword search page. Fixed typos in the project and managed merge conflicts.|
 |Hao li Chen (hche767) | Fix bugs|
-|Run Qin (rqin005) | Text To Go|
+|Run Qin (rqin005) | Fix doc file uploading bugs|
 
 ## Week10 (Sprint 8)
 |Name| Contribution|
@@ -94,7 +94,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) |Bug fixing and re-implementing the whole UI to the client's new needs. |
 |Young Hyun (Andy) Jang (yjan021) | Fixed navigation bug where a button was pointing to a wrong page. Added functionality to initialize Summarize with Enter. Allowed summarizing without keywords. Restricted uploadable file to only the ones supported by our web app. Added checker for invalid file types. Changed keyword splitting character. Fixed a bug where inactive duplicate file was showing up in the upload page. Hid summarize button in upload page when no files are uploaded. Fixed issue with text colour changing in the Summary page.|
 |Hao li Chen (hche767) | Pair Programming with Run developing new UI.|
-|Run Qin (rqin005) | | 
+|Run Qin (rqin005) | Pair Programming with Hao li on new UI design development.| 
 
 ## Week11 (Sprint 9) - System's week
 |Name| Contribution|
@@ -106,7 +106,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
 |Young Hyun (Andy) Jang (yjan021) | No contribution in this sprint due to System's week.| 
 |Hao li Chen (hche767) | Pair programming with Run modifying summary result format.|
-|Run Qin (rqin005) | |
+|Run Qin (rqin005) |Pair programming with Hao li. Improve usability and readability on the summary result page. |
 
 ## Week12 (Sprint 10)
 |Name| Contribution|
@@ -118,4 +118,4 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) | Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.|
 |Young Hyun (Andy) Jang (yjan021) | Mainly acted as a tester finding bugs and fixing them. Added feature where Summarize and Extract Buttons are hidden when no files are uploaded. Refined keyword extraction output and improved readability. Added filename on the Keyword Extraction page. |
 |Hao li Chen (hche767) | Pair Programming with Run developing new UI.| 
-|Run Qin (rqin005) | |
+|Run Qin (rqin005) |Imporve current version and new design usability with Hao li. |
