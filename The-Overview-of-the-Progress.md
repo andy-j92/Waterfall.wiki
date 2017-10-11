@@ -22,7 +22,7 @@ We had 13 user stories.
 * #9. As a user I want the summaries to be easy to read and know the status when I upload a file, so that I can be confident when I use the system.
 * #10. As a user I want to click on a extracted keyword, so that I can form a summary using that keyword.
 * #11 Bug Fixes
-* #12. Improve performance
+* #12. As a user I want optimized performance, so that I can use the web site without any problems.
 * #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 ## Acceptance Tests 
 ### Passed
