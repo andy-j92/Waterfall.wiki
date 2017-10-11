@@ -35,6 +35,6 @@ We have 2 user stories that have failed to meet the story's specific requirement
 * #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 ## Actual Velocity vs Estimated Velocity
 ![](https://github.com/andy-j92/Waterfall/blob/master/Documents/burndownchart_final.png)
-## Progress up to Prototype
+## Progress
 ![](https://github.com/andy-j92/Waterfall/blob/master/Documents/trello_final1.png)
 ![](https://github.com/andy-j92/Waterfall/blob/master/Documents/trello_final2.png)
