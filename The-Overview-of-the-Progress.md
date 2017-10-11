@@ -5,7 +5,7 @@ At the end it can be seen that we completed every user story except one.
 
 #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 
-This was an extra one added in by the product owner to do if we happen to have any time towards the end of the project. We left one pair programming group (Suhan and Nipoon) to tackle this. It was found that working with cache and session storage on an Android/IOS wrapper was harder than anticipated. Hence, due to time constraints it was unable to be fully completed. However, a simple incomplete prototype was created using a WebView on Android Studio.<br />
+This was an extra one added in by the product owner to do if we happen to have any time towards the end of the project. We left one pair programming group (Suhan and Nipoon) to tackle this in the last sprint. It was found that working with cache and session storage on an Android/IOS wrapper was harder than anticipated. Hence, due to time constraints it was unable to be fully completed. However, a simple incomplete prototype was created using a WebView on Android Studio.<br />
 
 Trello Board link: https://trello.com/b/fpchDYkn/waterfall
 
