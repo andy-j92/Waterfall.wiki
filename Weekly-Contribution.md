@@ -113,7 +113,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | Improved the usability/performance. Keywords are now being stored in session storage. Removed unnecessary procedure in the UI.|
 |Nipoon Patel (npat759) | Researched on prototype for a wrapper to encapculate our web application |
-|Kevin Lewis (klew844) | |
+|Kevin Lewis (klew844) |No contribution this week due to Master's submissions |
 |Suhan Muppavaram (smup473) | Added highlighting to keyword search. Added highlighting to the extracted keyword search. Optimised uploading code to remove the nested loop and improve performance.|
 |Joel Jeevan (ajee773) | Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.|
 |Young Hyun (Andy) Jang (yjan021) | Mainly acted as a tester finding bugs and fixing them. Added feature where Summarize and Extract Buttons are hidden when no files are uploaded. Refined keyword extraction output and improved readability. Added filename on the Keyword Extraction page. |
