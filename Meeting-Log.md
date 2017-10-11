@@ -217,3 +217,45 @@ Retrospectives:
 ```
 Sprint Tasks completed:  
 ```
+
+## Sprint 8 - 29/09/2017
+```
+Planning:  
+```
+```
+Review: 
+```
+```
+Retrospectives: 
+```
+```
+Sprint Tasks completed:  
+```
+
+## Sprint 9 - 06/10/2017
+```
+Planning:  
+```
+```
+Review: 
+```
+```
+Retrospectives: 
+```
+```
+Sprint Tasks completed:  
+```
+
+## Sprint 10 - 13/10/2017
+```
+Planning:  
+```
+```
+Review: 
+```
+```
+Retrospectives: 
+```
+```
+Sprint Tasks completed:  
+```
