@@ -90,7 +90,7 @@ Nipoon Patel (npat759): (Pair programmed with Suhan) Fixed dependency issues.
 
 Kevin Lewis(klew844):Pair programmed with Joel to add file deletion feature,bootsrap spinner when request is being processed, and generating summary using the extracted key words and implementing the client's requested theme to the UI. We also decided on a lightweight bootstrap spinner since the heavier ones were taking time to load and making the page slower.
 
-Suhan Muppavaram(smup473): (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.
+Suhan Muppavaram(smup473): None due to part 4.
 
 Joel Jeevan (ajee773):Pair programming with Kevin to add file deletion feature,spinner,summary through extracted key words and implementing the client's requested theme to the UI.
 
@@ -108,7 +108,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis(klew844):
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.
 
 Joel Jeevan (ajee773): 
 
@@ -126,7 +126,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis(klew844):
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): (pair programmed with Nipoon) Refactored the extracted keywords on Extract page to be more readable. Added bullet points to each keyword with red highlighting on mouseover. Snackbar pop up added for incorrect file types.
 
 Joel Jeevan (ajee773): 
 
@@ -144,7 +144,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis(klew844):
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): No contribution this sprint due to System's week. Made sure cloud server was running for the client to check.
 
 Joel Jeevan (ajee773): No contribution this sprint due to System's week.
 
@@ -162,7 +162,7 @@ Nipoon Patel (npat759):
 
 Kevin Lewis(klew844):
 
-Suhan Muppavaram(smup473):
+Suhan Muppavaram(smup473): Added highlighting to keyword search. Added highlighting to the extracted keyword search. Optimised uploading code to remove the nested loop and improve performance. 
 
 Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
 
