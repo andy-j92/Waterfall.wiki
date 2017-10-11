@@ -114,7 +114,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021): 
 
-Hao li Chen (hche767): 
+Hao li Chen (hche767): Fix bugs
 
 Run Qin (rqin005): 
 
@@ -132,7 +132,7 @@ Joel Jeevan (ajee773):
 
 Young Hyun (Andy) Jang (yjan021): 
 
-Hao li Chen (hche767): 
+Hao li Chen (hche767): Pair Programming with Run developing new UI. 
 
 Run Qin (rqin005): 
 
@@ -150,7 +150,7 @@ Joel Jeevan (ajee773): No contribution this sprint due to System's week.
 
 Young Hyun (Andy) Jang (yjan021): 
 
-Hao li Chen (hche767): 
+Hao li Chen (hche767): Pair programming with Run modifying summary result format.
 
 Run Qin (rqin005): 
 
@@ -168,6 +168,6 @@ Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changi
 
 Young Hyun (Andy) Jang (yjan021): 
 
-Hao li Chen (hche767): 
+Hao li Chen (hche767): Pair Programming with Run developing new UI. 
 
 Run Qin (rqin005): 
