@@ -13,6 +13,7 @@ CV analyzer is a useful tool for determining the best fitting applicants for a p
 A summary of a CV is produced by using the keywords analysed by Pyteaser library. This form of summarization provides an overall summary of a CV.
 
 Pyteaser GitHub repo can be found at the link below.
+
 https://github.com/xiaoxu193/PyTeaser
 
 ## Summarization (based on keywords)
