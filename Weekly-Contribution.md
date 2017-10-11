@@ -80,7 +80,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Kevin Lewis (klew844) | Text To Go|
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.|
 |Joel Jeevan (ajee773) | Text To Go|
-|Young Hyun (Andy) Jang (yjan021) | Text To Go|
+|Young Hyun (Andy) Jang (yjan021) | Applied styling on keyword search page. Fixed typos in the project and managed merge conflicts.|
 |Hao li Chen (hche767) | Fix bugs|
 |Run Qin (rqin005) | Text To Go|
 
