@@ -1,3 +1,6 @@
+|Name| UPI| GitHub Account
+|----------|:----------|:----------|
+
 * **Seung Ho (Brian) Lee**
   * UPI: slee559
   * GitHub Account: slee559 & Nysird
