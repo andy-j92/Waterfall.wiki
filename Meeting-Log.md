@@ -299,7 +299,7 @@ Planning:
 ```
 Review: 
 - completed all but one user story
-- got lots of work done and made product up to shippable standards
+- got lots of work done and made product up to shippable standard
 - really improved the UI by using custom fonts
 - worked on the efficiency of the data storing so it works faster
 ```
