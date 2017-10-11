@@ -100,7 +100,7 @@ Hao li Chen (hche767): Using another library which is supported in Linux(server 
 
 Run Qin (rqin005): Fixed bugs of file uploading on the Ubuntu system (because our server is Ubuntu based).
 
-## Week9 (Sprint 7) (System's week)
+## Week9 (Sprint 7) 
 
 Seung Ho (Brian) Lee (slee559):
 
@@ -136,3 +136,38 @@ Hao li Chen (hche767):
 
 Run Qin (rqin005): 
 
+## Week11 (Sprint 9)
+
+Seung Ho (Brian) Lee (slee559):
+
+Nipoon Patel (npat759): 
+
+Kevin Lewis(klew844):
+
+Suhan Muppavaram(smup473):
+
+Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
+
+Young Hyun (Andy) Jang (yjan021): 
+
+Hao li Chen (hche767): 
+
+Run Qin (rqin005): 
+
+## Week12 (Sprint 10)
+
+Seung Ho (Brian) Lee (slee559):
+
+Nipoon Patel (npat759): 
+
+Kevin Lewis(klew844):
+
+Suhan Muppavaram(smup473):
+
+Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
+
+Young Hyun (Andy) Jang (yjan021): 
+
+Hao li Chen (hche767): 
+
+Run Qin (rqin005): 
