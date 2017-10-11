@@ -7,7 +7,7 @@ CV Analyzer uses libraries to provide the features.
 * Other libraries to extract texts from file(s).
 
 ```
-Also, the server exposes a set of APIs to the client side. See [****]() for more details.
+Also, the server exposes a set of APIs to the client side. See [**Project APIs**](https://github.com/andy-j92/Waterfall/wiki/Project-APIs) for more details.
 ```
 
 # UML Sequence Diagrams
