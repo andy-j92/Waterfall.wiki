@@ -15,3 +15,7 @@ Summarization (based on keywords)
 ```
 Keyword extraction is omitted as it is a web service from textrazor
 ```
+
+## How to run the test script
+
+* Make sure the environment is set up
