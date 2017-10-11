@@ -118,4 +118,4 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) | Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.|
 |Young Hyun (Andy) Jang (yjan021) | Mainly acted as a tester finding bugs and fixing them. Added feature where Summarize and Extract Buttons are hidden when no files are uploaded. Refined keyword extraction output and improved readability. Added filename on the Keyword Extraction page. |
 |Hao li Chen (hche767) | Pair Programming with Run developing new UI.| 
-|Run Qin (rqin005) |Imporve current version and new design usability with Hao li. |
+|Run Qin (rqin005) |Imporve current version and new design usability with Hao li. Fix summary result page desplay/format bugs |
