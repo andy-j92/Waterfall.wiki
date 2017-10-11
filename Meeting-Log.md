@@ -222,7 +222,6 @@ Sprint Tasks completed:
 10d. Seeing the summary which has been summarized using the clicked keyword.
 11a. Up-loadable file type unchecked
 11b. Submit/Upload without any chosen files not checked
-
 ```
 
 ## Sprint 8 - 29/09/2017
@@ -283,5 +282,4 @@ Sprint Tasks completed:
 12a. Store keywords into session storage
 12b. Research on other text summarising tools to improve summary output.
 12c. Add highlighting to typed keywords and highlight clickable keywords in summary.
-
 ```
