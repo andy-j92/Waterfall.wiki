@@ -20,7 +20,7 @@ Also, the server exposes a set of APIs to the client side. See [**Project APIs**
 4. The summaries are displayed on the UI,
 
 ## UML Sequence Diagram for extracting keywords.
-![](https://github.com/andy-j92/Waterfall/blob/master/Documents/UML_Sequence_Keywords.png)
+![](https://github.com/andy-j92/Waterfall/blob/master/Documents/UML_Sequence_Keyword.png)
 1. User uploads file(s).
 2. Submit button uploads the file(s) to the server to extract the texts.
 3. The texts are stored in the session storage for performance.
