@@ -4,7 +4,7 @@ We are progressing at a steady pace as along with the expected velocity. There h
 Trello Board link: https://trello.com/b/fpchDYkn/waterfall
 
 ## State of user stories
-Currently, we have completed 8 user stories.
+We had 13 user stories.
 * #1. Research and decide on technology for the backend.
 * #2. As a user, I want to be able to upload a file containing text, so that I can get a summarized version.
 * #3. As a user, I want to be able to summarize text files, so that I can efficiently decide whether certain people are suitable for a specific role.
@@ -20,7 +20,7 @@ Currently, we have completed 8 user stories.
 * #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 ## Acceptance Tests 
 ### Passed
-We have 8 user stories that are passed, as shown above, the completed user stories
+We have 12 user stories that are passed, as shown above, the completed user stories. Some of them were completed after serveral iterations.
 ### Failed
 We have 2 user stories that have failed to meet the story's specific requirements. There were some subtasks in these user stories which passed in the first iteration. However, there were others which failed and had to be tested again in the following iteration. These were tested again and have passed before the prototype was due.
 * #4. As a user, I want to be able to specify keywords to retrieve the information related to the keywords(from all uploaded files), so that I can reduce searching time.
