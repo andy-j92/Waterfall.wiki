@@ -76,7 +76,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Name| Contribution|
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | Fixed bugs. Non-ASCII characters in all file types were not handled correctly.|
-|Nipoon Patel (npat759) | Text To Go| 
+|Nipoon Patel (npat759) | (pair programmed with Suhan) Installed missing dependencies on the server with Suhan. And mixed bugs as they were discovered. | 
 |Kevin Lewis (klew844) | Text To Go|
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.|
 |Joel Jeevan (ajee773) | Pair programming with Kevin to refine the file deletion feature,spinner,summary through extracted key words and implementing them to client's requested UI theme|
