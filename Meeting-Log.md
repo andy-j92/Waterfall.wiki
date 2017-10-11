@@ -216,6 +216,13 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+9a. Fix text box overflow render issue - Seeing the box is dynamic and moving down as the size of the summaries grow
+9b. Change logo and header colour
+9h. Upload multiple files at once - Being able to select multiple files at once and, Being able to parse the selected files to the server at once.
+10d. Seeing the summary which has been summarized using the clicked keyword.
+11a. Up-loadable file type unchecked
+11b. Submit/Upload without any chosen files not checked
+
 ```
 
 ## Sprint 8 - 29/09/2017
@@ -230,6 +237,14 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+9c. View a progress bar on extraction
+9d. Make upload text field, button text responsive - Showing that it adapts to all environments. I.e Android phones and tablets etc
+9e. Ensure Extraction is readable - The summarized text should be humanly readable with some relevance.
+9g. Add SnackBar feedback
+10b. Enable Hyperlinking for clicking
+10c. Retrieve summary based on clicked keyword by invoking an API
+11c.Temp files not removed
+11e. Update and check when "summary" and "extract" buttons at the top-right of the screen are clicked
 ```
 
 ## Sprint 9 - 06/10/2017
@@ -244,8 +259,12 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+11d. Replace full stop with special chars when separating each sentence from a summary
+9f. New line formatting on results - Seeing that a new line character is no longer being seen in result
+9i. Make bullet points for keywords and make more readable. - View bullet points for each keyword to separate out words and, Highlight selected keyword.
+10a. Split the received keywords
+11d. Replace full stop with special chars when separating each sentence from a summary
 ```
-
 ## Sprint 10 - 13/10/2017
 ```
 Planning:  
@@ -258,4 +277,11 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+9j. Remove extract button
+11f. The “summarise” button shouldn’t be shown when there are no files uploaded
+11g. Remove the contents in the brackets from the extracted keywords
+12a. Store keywords into session storage
+12b. Research on other text summarising tools to improve summary output.
+12c. Add highlighting to typed keywords and highlight clickable keywords in summary.
+
 ```
