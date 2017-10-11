@@ -2,3 +2,4 @@
 * Install libraries listed in the requirements.txt
    * sudo pip install requirements.txt
    * It is located in Documents folder
+   * https://github.com/andy-j92/Waterfall/blob/master/Documents/requirements.txt
