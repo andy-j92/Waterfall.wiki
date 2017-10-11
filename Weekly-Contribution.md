@@ -112,7 +112,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Name| Contribution|
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | Improved the usability/performance. Keywords are now being stored in session storage. Removed unnecessary procedure in the UI.|
-|Nipoon Patel (npat759) | |
+|Nipoon Patel (npat759) | Researched on prototype for a wrapper to encapculate our web application |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | Added highlighting to keyword search. Added highlighting to the extracted keyword search. Optimised uploading code to remove the nested loop and improve performance.|
 |Joel Jeevan (ajee773) | Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.|
