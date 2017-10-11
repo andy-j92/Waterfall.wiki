@@ -230,7 +230,6 @@ Sprint Tasks completed:
 9c. View a progress bar on extraction
 9d. Make upload text field, button text responsive - Showing that it adapts to all environments. I.e Android phones and tablets etc
 9e. Ensure Extraction is readable - The summarized text should be humanly readable with some relevance.
-9g. Add SnackBar feedback
 9a. Fix text box overflow render issue - Seeing the box is dynamic and moving down as the size of the summaries grow
 9b. Change logo and header colour
 9h. Upload multiple files at once - Being able to select multiple files at once and, Being able to parse the selected files to the server at once.
@@ -260,6 +259,7 @@ Retrospectives:
 ```
 ```
 Sprint Tasks completed:  
+9g. Add SnackBar feedback
 10b. Enable Hyperlinking for clicking
 10c. Retrieve summary based on clicked keyword by invoking an API
 11c.Temp files not removed
