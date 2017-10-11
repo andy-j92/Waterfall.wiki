@@ -89,7 +89,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | Improved usability of the application. Added features such as uploading multiple files. Also, fixed bugs, summarised texts were not split correctly to have the desired behaviour.|
 |Nipoon Patel (npat759) |  (pair programmed with Suhan) Worked on removing temp files which were being stored on the server. This was not needed as we could easily extract the content of the file and post it to the server. Having the file there proved to be a waste.|
-|Kevin Lewis (klew844) | |
+|Kevin Lewis (klew844) |Fixed issues with front end JavaScript logic which was used to display keywords. Solved the problem of occasional blank keywords appearing in certain iterations. |
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Refactored the extracted keywords on Extract page to be more readable. Added bullet points to each keyword with red highlighting on mouseover. Snackbar pop up added for incorrect file types.|
 |Joel Jeevan (ajee773) |Bug fixing and re-implementing the whole UI to the client's new needs. |
 |Young Hyun (Andy) Jang (yjan021) | Fixed navigation bug where a button was pointing to a wrong page. Added functionality to initialize Summarize with Enter. Allowed summarizing without keywords. Restricted uploadable file to only the ones supported by our web app. Added checker for invalid file types. Changed keyword splitting character. Fixed a bug where inactive duplicate file was showing up in the upload page. Hid summarize button in upload page when no files are uploaded. Fixed issue with text colour changing in the Summary page.|
@@ -101,7 +101,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | No contribution in this sprint due to System's week.|
 |Nipoon Patel (npat759) | No contribution in this sprint due to System's week. |
-|Kevin Lewis (klew844) | |
+|Kevin Lewis (klew844) |Text to go |
 |Suhan Muppavaram (smup473) | No contribution in this sprint due to System's week. Made sure cloud server was running for the client to check.|
 |Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
 |Young Hyun (Andy) Jang (yjan021) | No contribution in this sprint due to System's week.| 
