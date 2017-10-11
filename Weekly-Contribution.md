@@ -99,3 +99,38 @@ Young Hyun (Andy) Jang (yjan021): None due to Part4.
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOC and PPT.
 
 Run Qin (rqin005): Fixed bugs of file uploading on the Ubuntu system (because our server is Ubuntu based).
+
+## Week9 (Sprint 7) (System's week)
+
+Seung Ho (Brian) Lee (slee559):
+
+Nipoon Patel (npat759): 
+Kevin Lewis(klew844):
+
+Suhan Muppavaram(smup473):
+
+Joel Jeevan (ajee773):
+
+Young Hyun (Andy) Jang (yjan021): 
+
+Hao li Chen (hche767): 
+
+Run Qin (rqin005): 
+
+## Week10 (Sprint 8)
+
+Seung Ho (Brian) Lee (slee559):
+
+Nipoon Patel (npat759): 
+Kevin Lewis(klew844):
+
+Suhan Muppavaram(smup473):
+
+Joel Jeevan (ajee773):
+
+Young Hyun (Andy) Jang (yjan021): 
+
+Hao li Chen (hche767): 
+
+Run Qin (rqin005): 
+
