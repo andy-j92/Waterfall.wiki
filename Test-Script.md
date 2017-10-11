@@ -1,5 +1,5 @@
 # Features Tested
-tests.py in Server folder tests our features.
+tests.py in Server folder tests our features. <br/>
 Run the test script first before deploying the server
 ```
 Text extraction from various file types including doc, docx, pdf, ppt, and pptx
