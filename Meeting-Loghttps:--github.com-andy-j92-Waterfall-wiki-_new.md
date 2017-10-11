@@ -1,6 +1,6 @@
 # Weekly Sprint
 *Note: We have considered 10 sprints even though it said only 5 sprints in the course outline. We felt 10 was more approporiate as we had meetings, sprint reviews, sprint retrospectives in the holidays and systems week.*
-## Sprint 1 
+## Sprint 1  
 ### 1 pm ~ 2 pm, 11/08/2017 on Skype. Attendees: Everyone
 ```
 Planning: 
