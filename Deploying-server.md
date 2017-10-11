@@ -15,4 +15,8 @@ Note* The cloud computer is running an Ubunutu 14.04 instance.
 	- chmod 600 WebClient1.pem
 
 # Local Service
-1. 
+1. Open terminal on Linux/Ubuntu machine
+2. Navigate to Server directory
+3. Type in "python server.py"
+4. Go to favourite browser and type in "localhost"
+5.The website should appear and you may start using it
