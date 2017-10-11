@@ -204,15 +204,26 @@ Sprint Tasks completed:
 8c. Add a spinner to let user know the file is being uploaded
 8d. Upon results, show the correspoind file name
 ```
-## Sprint 7 - 22/09/2017
+## Sprint 7 - no physical meeting because of part4 exhibition but communicated through email
 ```
 Planning:  
+- complete many tasks to recover from slow performance in last sprint
+- complete as many tasks before systems week
+- provide feedback to user when file is being uploaded and feedback when wrong type is uploaded
+- make general UI more responsive
 ```
 ```
 Review: 
+- important features of UI were implemented/fixed
+- the summarized text much easier to read with bullet points and highlight
+- can upload multiple files at once so makes it easier for the user
 ```
 ```
 Retrospectives: 
+- managed to complete a lot of tasks : GOOD
+- UI more responsive on web and mobile view : GOOD
+- test everything well before moving forward : IMPROVEMENTS
+- think logically how a user would use the website and try cater for that : IMPROVEMENTS
 ```
 ```
 Sprint Tasks completed:  
@@ -228,7 +239,7 @@ Sprint Tasks completed:
 11b. Submit/Upload without any chosen files not checked
 ```
 
-## Sprint 8 - 29/09/2017
+## Sprint 8 - no physical meeting because PO was very busy but communicated through email
 ```
 Planning:  
 ```
