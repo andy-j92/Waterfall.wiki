@@ -1,5 +1,4 @@
 # Amazon Web Services
-===========================
 
 Note* The cloud computer is running an Ubunutu 14.04 instance. 
 
@@ -16,4 +15,4 @@ Note* The cloud computer is running an Ubunutu 14.04 instance.
 	- chmod 600 WebClient1.pem
 
 # Local Service
-===========================
+1. 
