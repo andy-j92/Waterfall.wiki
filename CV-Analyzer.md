@@ -1,4 +1,7 @@
-# CV Analyzer 
+# CV Analyzer
+
+Welcome to Team Waterfall's online Wiki!
+ 
 ## Introduction
 CV analyzer is a useful tool for determining the best fitting applicants for a project. This is done by providing a short 
  but informative summary of the applicants' CV using one of the three summarization methods:
