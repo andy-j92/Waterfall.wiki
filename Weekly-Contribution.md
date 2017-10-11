@@ -67,7 +67,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Nipoon Patel (npat759) | (Pair programmed with Suhan) Fixed dependency issues.|
 |Kevin Lewis (klew844) | Pair programmed with Joel to add file deletion feature,bootsrap spinner when request is being processed, and generating summary using the extracted key words and implementing the client's requested theme to the UI. We also decided on a lightweight bootstrap spinner since the heavier ones were taking time to load and making the page slower.|
 |Suhan Muppavaram (smup473) | None due to part 4.|
-|Joel Jeevan (ajee773) | Pair programming with Kevin to add file deletion feature,spinner,summary through extracted key words and implementing the client's requested theme to the UI.|
+|Joel Jeevan (ajee773) |None due to Part 4 seminar|
 |Young Hyun (Andy) Jang (yjan021) | None due to Part4.|
 |Hao li Chen (hche767) | Using another library which is supported in Linux(server OS) to deal with DOC and PPT.|
 |Run Qin (rqin005) | Fixed bugs of file uploading on the Ubuntu system (because our server is Ubuntu based).|
@@ -79,7 +79,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Nipoon Patel (npat759) | Text To Go| 
 |Kevin Lewis (klew844) | Text To Go|
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.|
-|Joel Jeevan (ajee773) | Text To Go|
+|Joel Jeevan (ajee773) | Pair programming with Kevin to refine the file deletion feature,spinner,summary through extracted key words and implementing them to client's requested UI theme|
 |Young Hyun (Andy) Jang (yjan021) | Applied styling on keyword search page. Fixed typos in the project and managed merge conflicts.|
 |Hao li Chen (hche767) | Fix bugs|
 |Run Qin (rqin005) | Text To Go|
@@ -91,7 +91,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Nipoon Patel (npat759) | |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Refactored the extracted keywords on Extract page to be more readable. Added bullet points to each keyword with red highlighting on mouseover. Snackbar pop up added for incorrect file types.|
-|Joel Jeevan (ajee773) | |
+|Joel Jeevan (ajee773) |Bug fixing and re implementing the whole UI |
 |Young Hyun (Andy) Jang (yjan021) | Fixed navigation bug where a button was pointing to a wrong page. Added functionality to initialize Summarize with Enter. Allowed summarizing without keywords. Restricted uploadable file to only the ones supported by our web app. Added checker for invalid file types. Changed keyword splitting character. Fixed a bug where inactive duplicate file was showing up in the upload page. Hid summarize button in upload page when no files are uploaded. Fixed issue with text colour changing in the Summary page.|
 |Hao li Chen (hche767) | Pair Programming with Run developing new UI.|
 |Run Qin (rqin005) | | 
