@@ -23,10 +23,11 @@ Natural language processing is used to extract keywords with their corresponding
 
 ## Other researched text extraction tools
 There were multiple other extraction tools researched to make the output summary better. These can be found in the links below. 
+
 https://github.com/assafelovic/nlp_url_summarizer
 https://github.com/giorgosera/pythia/blob/dev/analysis/summarization/summarization.py
 
-Many of the above tools were tested using python and proved to work well. But there was a major problem which prevented us from using them. We required a tool which made summaries based on the keywords we passed in.
+Many of the above tools were tested using python and proved to work well. But there was a major limitation to these which prevented them from using in the final product. We required a tool which made summaries based on the keywords we passed in. Even though the output summaries were good they were unable to take in keywords to form their summaries. Pyteaser was the only one we came across which could take in keywords.
 
 ## Links To Wiki
  
