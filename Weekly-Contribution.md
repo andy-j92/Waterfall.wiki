@@ -109,7 +109,7 @@ Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773): No contribution this sprint due to System's week.
 
 Young Hyun (Andy) Jang (yjan021): 
 
@@ -126,7 +126,7 @@ Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773):
+Joel Jeevan (ajee773): 
 
 Young Hyun (Andy) Jang (yjan021): 
 
