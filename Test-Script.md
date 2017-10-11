@@ -20,3 +20,8 @@ Keyword extraction is omitted as it is a web service from textrazor
 
 * Make sure the environment is set up
   * [**Environment**](https://github.com/andy-j92/Waterfall/wiki/Environment)
+* Open a terminal or IDE
+* Navigate to [Project_path]/Server
+  * cd [Project_path]/Server on terminal
+* Run the test
+  * python tests.py on terminal
