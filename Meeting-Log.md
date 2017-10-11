@@ -246,15 +246,21 @@ Sprint Tasks completed:
 11e. Update and check when "summary" and "extract" buttons at the top-right of the screen are clicked
 ```
 
-## Sprint 9 - 06/10/2017
+## Sprint 9 - no physical meeting because PO was very busy but communicated through email
 ```
 Planning:  
+- complete as much as we can as we can from the past sprint and take new tasks when possible
 ```
 ```
 Review: 
+- completed formatting for the summary so it is displayed as bullet points, this makes it easy to read
+- highlighted selected keyword in the summary to make it easy to see where it is in the text
 ```
 ```
 Retrospectives: 
+- progress slow because of systems week : BAD
+- other team members still working who does not have systems week : GOOD
+- non-part4 members kept the part4 members updated of their progress : GOOD
 ```
 ```
 Sprint Tasks completed:  
@@ -262,9 +268,10 @@ Sprint Tasks completed:
 9i. Make bullet points for keywords and make more readable. - View bullet points for each keyword to separate out words and, Highlight selected keyword.
 11d. Replace full stop with special chars when separating each sentence from a summary
 ```
-## Sprint 10 - No meeting, due to systems wee
+## Sprint 10 - No physical meeting due to systems week but communicated through emails with the PO
 ```
 Planning:  
+- try complete as many remaining tasks as possible
 - make the UI a better by using custom fonts
 - make the whole project more efficient
 - start working on Android and IOS wrappers to encapsulate the web application
