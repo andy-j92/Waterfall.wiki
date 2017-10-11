@@ -27,7 +27,8 @@ We have 2 user stories that have failed to meet the story's specific requirement
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
 ### Not attempted
 * #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
-## Actual Velocity vs Estimated Velocity up to Prototype
-![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
+## Actual Velocity vs Estimated Velocity
+![](https://github.com/andy-j92/Waterfall/blob/Development/Documents/burndownchart_final.png)
 ## Progress up to Prototype
-![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/trello_prototype.png)
+![](https://github.com/andy-j92/Waterfall/blob/Development/Documents/trello_final1.png)
+![](https://github.com/andy-j92/Waterfall/blob/Development/Documents/trello_final2.png)
