@@ -262,12 +262,19 @@ Sprint Tasks completed:
 9i. Make bullet points for keywords and make more readable. - View bullet points for each keyword to separate out words and, Highlight selected keyword.
 11d. Replace full stop with special chars when separating each sentence from a summary
 ```
-## Sprint 10 - 13/10/2017
+## Sprint 10 - No meeting, due to systems wee
 ```
 Planning:  
+- make the UI a better by using custom fonts
+- make the whole project more efficient
+- start working on Android and IOS wrappers to encapsulate the web application
 ```
 ```
 Review: 
+- completed all but one user story
+- got lots of work done and made product up to shippable standards
+- really improved the UI by using custom fonts
+- worked on the efficiency of the data storing so it works faster
 ```
 ```
 Retrospectives: 
