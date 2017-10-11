@@ -105,6 +105,7 @@ Run Qin (rqin005): Fixed bugs of file uploading on the Ubuntu system (because ou
 Seung Ho (Brian) Lee (slee559):
 
 Nipoon Patel (npat759): 
+
 Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
@@ -122,11 +123,12 @@ Run Qin (rqin005):
 Seung Ho (Brian) Lee (slee559):
 
 Nipoon Patel (npat759): 
+
 Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): 
+Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
 
 Young Hyun (Andy) Jang (yjan021): 
 
