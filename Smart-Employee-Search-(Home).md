@@ -26,7 +26,7 @@ Natural language processing is used to extract keywords with their corresponding
 
 [**##Team Members**](https://github.com/andy-j92/Waterfall/wiki/Team-Members)
 
-[**##Progress Overview**](https://github.com/andy-j92/Waterfall/wiki/The-Overview-of-the-Progress)
+[**##Project Progress Overview**](https://github.com/andy-j92/Waterfall/wiki/The-Overview-of-the-Progress)
 
 [**##Weekly Contributions**](https://github.com/andy-j92/Waterfall/wiki/Weekly-Contribution)
 
