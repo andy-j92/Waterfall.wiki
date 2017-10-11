@@ -19,5 +19,4 @@ Note* The cloud computer is running an Ubunutu 14.04 instance.
 2. Navigate to Server directory
 3. Type in "python server.py"
 4. Go to favorite browser and type in "localhost"
-
 5.The website should appear and you may start using it
