@@ -75,7 +75,7 @@ Note* 50-50 contributions were made in pair programming practices.
 ## Week9 (Sprint 7) 
 |Name| Contribution|
 |----------|:-------------|
-|Seung Ho (Brian) Lee (slee559) | Text To Go|
+|Seung Ho (Brian) Lee (slee559) | Fixed bugs. Non-ASCII characters in all file types were not handled correctly.|
 |Nipoon Patel (npat759) | Text To Go| 
 |Kevin Lewis (klew844) | Text To Go|
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Cloud server missing dependencies to run doc and ppt. Installed dependencies and refactored code.|
@@ -87,7 +87,7 @@ Note* 50-50 contributions were made in pair programming practices.
 ## Week10 (Sprint 8)
 |Name| Contribution|
 |----------|:-------------|
-|Seung Ho (Brian) Lee (slee559) | |
+|Seung Ho (Brian) Lee (slee559) | Improved usability of the application. Added features such as uploading multiple files. Also, fixed bugs, summarised texts were not split correctly to have the desired behaviour.|
 |Nipoon Patel (npat759) | |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Refactored the extracted keywords on Extract page to be more readable. Added bullet points to each keyword with red highlighting on mouseover. Snackbar pop up added for incorrect file types.|
@@ -99,7 +99,7 @@ Note* 50-50 contributions were made in pair programming practices.
 ## Week11 (Sprint 9) - System's week
 |Name| Contribution|
 |----------|:-------------|
-|Seung Ho (Brian) Lee (slee559) | |
+|Seung Ho (Brian) Lee (slee559) | No contribution this sprint due to System's week.|
 |Nipoon Patel (npat759) | |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | No contribution this sprint due to System's week. Made sure cloud server was running for the client to check.|
@@ -111,7 +111,7 @@ Note* 50-50 contributions were made in pair programming practices.
 ## Week12 (Sprint 10)
 |Name| Contribution|
 |----------|:-------------|
-|Seung Ho (Brian) Lee (slee559) | |
+|Seung Ho (Brian) Lee (slee559) | Improved the usability/performance. Keywords are now being stored in session storage. Removed unnecessary procedure in the UI.|
 |Nipoon Patel (npat759) | |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | Added highlighting to keyword search. Added highlighting to the extracted keyword search. Optimised uploading code to remove the nested loop and improve performance.|
