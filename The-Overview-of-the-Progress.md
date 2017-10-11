@@ -1,5 +1,5 @@
 # Summary
-We are progressing at a steady pace as along with the expected velocity. There has been a spike due to the change in the client's requirements. <br />
+We are progressing at a steady pace as along with the expected velocity. There has been a spike in sprint 5 of the project due to the change in the client's requirements. But we tackled it down by increasing our workload during the next couple of sprints. This resulted in our velocity to be more closely matched to the required. There was another dip in performance around sprints 8 and 9. This was due to the Part IV final project submission and the systems week. After systems week we increased our productivity to complete all the user stories. <br />
 
 Trello Board link: https://trello.com/b/fpchDYkn/waterfall
 
