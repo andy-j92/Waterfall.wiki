@@ -88,7 +88,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Name| Contribution|
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | Improved usability of the application. Added features such as uploading multiple files. Also, fixed bugs, summarised texts were not split correctly to have the desired behaviour.|
-|Nipoon Patel (npat759) | |
+|Nipoon Patel (npat759) |  (pair programmed with Suhan) Worked on removing temp files which were being stored on the server. This was not needed as we could easily extract the content of the file and post it to the server. Having the file there proved to be a waste.|
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | (pair programmed with Nipoon) Refactored the extracted keywords on Extract page to be more readable. Added bullet points to each keyword with red highlighting on mouseover. Snackbar pop up added for incorrect file types.|
 |Joel Jeevan (ajee773) |Bug fixing and re-implementing the whole UI to the client's new needs. |
@@ -100,7 +100,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Name| Contribution|
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | No contribution in this sprint due to System's week.|
-|Nipoon Patel (npat759) | |
+|Nipoon Patel (npat759) | No contribution in this sprint due to System's week. |
 |Kevin Lewis (klew844) | |
 |Suhan Muppavaram (smup473) | No contribution in this sprint due to System's week. Made sure cloud server was running for the client to check.|
 |Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
