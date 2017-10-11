@@ -19,3 +19,4 @@ Keyword extraction is omitted as it is a web service from textrazor
 ## How to run the test script
 
 * Make sure the environment is set up
+  * [**Environment**](https://github.com/andy-j92/Waterfall/wiki/Environment)
