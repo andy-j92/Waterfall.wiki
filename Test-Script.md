@@ -1,5 +1,6 @@
 # Features Tested
 tests.py in Server folder tests our features.
+Run the test script first before deploying the server
 ```
 Text extraction from various file types including doc, docx, pdf, ppt, and pptx
 ```
@@ -22,6 +23,6 @@ Keyword extraction is omitted as it is a web service from textrazor
   * [**Environment**](https://github.com/andy-j92/Waterfall/wiki/Environment)
 * Open a terminal or IDE
 * Navigate to [Project_path]/Server
-  * cd [Project_path]/Server on terminal
+  * _cd [Project_path]/Server_ on terminal
 * Run the test
-  * python tests.py on terminal
+  * _python tests.py_ on terminal
