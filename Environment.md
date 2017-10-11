@@ -10,5 +10,5 @@ Install libraries listed in the requirements.txt.
 ```
 
 ```
-The platform is restricted to Linux/Ubuntu
+The platform is restricted to Linux/Ubuntu 14.04 or above
 ```
