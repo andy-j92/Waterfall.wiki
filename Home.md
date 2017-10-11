@@ -34,7 +34,7 @@ Many of the above tools were tested using python and proved to work well. But th
  
 [**Prototype Release**](https://github.com/andy-j92/Waterfall/tree/Prototype)
 
-[**Final Release**](https://github.com/andy-j92/Waterfall/tree/Prototype) (Change this)
+[**Final Release**](https://github.com/andy-j92/Waterfall)
 
 [**Team Members**](https://github.com/andy-j92/Waterfall/wiki/Team-Members)
 
