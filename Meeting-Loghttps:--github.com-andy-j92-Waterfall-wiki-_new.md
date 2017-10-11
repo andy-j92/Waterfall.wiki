@@ -242,12 +242,21 @@ Sprint Tasks completed:
 ## Sprint 8 - no physical meeting because PO was very busy but communicated through email
 ```
 Planning:  
+- take more tasks as required and complete them
+- create links for the key words so they summaries can be created for them
+- remove the files once the data is extracted and sent to the server
 ```
 ```
 Review: 
+- completed many important tasks and not the whole application looks more towards the completed product
+- whole github repo looks cleaner with temp files being deleted
+- can retrieve summaries based on keywords
 ```
 ```
 Retrospectives: 
+- could have completed more tasks : BAD
+- completed many key tasks : GOOD
+- many students busy but still try to get everyone involved in doing the tasks : IMPROVEMENTS
 ```
 ```
 Sprint Tasks completed:  
