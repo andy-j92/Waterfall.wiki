@@ -6,9 +6,8 @@ CV Analyzer uses libraries to provide the features.
 * Textrazor to extract keywords from the texts.
 * Other libraries to extract texts from file(s).
 
-```
 Also, the server exposes a set of APIs to the client side. See [**Project APIs**](https://github.com/andy-j92/Waterfall/wiki/Project-APIs) for more details.
-```
+
 
 # UML Sequence Diagrams
 ![](https://github.com/andy-j92/Waterfall/blob/master/Documents/UML_Sequence_Summary.png)
