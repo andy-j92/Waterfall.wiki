@@ -101,7 +101,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |----------|:-------------|
 |Seung Ho (Brian) Lee (slee559) | No contribution in this sprint due to System's week.|
 |Nipoon Patel (npat759) | No contribution in this sprint due to System's week. |
-|Kevin Lewis (klew844) |Text to go |
+|Kevin Lewis (klew844) |Tested existing features for bugs |
 |Suhan Muppavaram (smup473) | No contribution in this sprint due to System's week. Made sure cloud server was running for the client to check.|
 |Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
 |Young Hyun (Andy) Jang (yjan021) | No contribution in this sprint due to System's week.| 
