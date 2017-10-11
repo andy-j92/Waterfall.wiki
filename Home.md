@@ -32,19 +32,19 @@ Many of the above tools were tested using python and proved to work well. But th
 
 ## Links To Wiki
  
-[**##Prototype Release**](https://github.com/andy-j92/Waterfall/tree/Prototype)
+[**Prototype Release**](https://github.com/andy-j92/Waterfall/tree/Prototype)
 
-[**##Final Release**](https://github.com/andy-j92/Waterfall/tree/Prototype) (Change this)
+[**Final Release**](https://github.com/andy-j92/Waterfall/tree/Prototype) (Change this)
 
-[**##Team Members**](https://github.com/andy-j92/Waterfall/wiki/Team-Members)
+[**Team Members**](https://github.com/andy-j92/Waterfall/wiki/Team-Members)
 
-[**##Project Progress Overview**](https://github.com/andy-j92/Waterfall/wiki/The-Overview-of-the-Progress)
+[**Project Progress Overview**](https://github.com/andy-j92/Waterfall/wiki/The-Overview-of-the-Progress)
 
-[**##Weekly Contributions**](https://github.com/andy-j92/Waterfall/wiki/Weekly-Contribution)
+[**Weekly Contributions**](https://github.com/andy-j92/Waterfall/wiki/Weekly-Contribution)
 
-[**##Sprint Meeting Logs**](https://github.com/andy-j92/Waterfall/wiki/Meeting-Log)
+[**Sprint Meeting Logs**](https://github.com/andy-j92/Waterfall/wiki/Meeting-Log)
 
-[**##Reflections**](https://github.com/andy-j92/Waterfall/wiki/Reflection-Points-From-Retrospectives)
+[**Reflections**](https://github.com/andy-j92/Waterfall/wiki/Reflection-Points-From-Retrospectives)
 
 
 
