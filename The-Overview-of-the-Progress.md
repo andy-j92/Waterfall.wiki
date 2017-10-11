@@ -13,6 +13,11 @@ Currently, we have completed 8 user stories.
 * #6. As a user, I want to be able to extract keywords from a text file and rank the most relevant keywords, so that I can see a simple list of an individual’s capabilities.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
 * #8 As a user, I want to be able to upload as soon as I submit my document and have a way of knowing its succeeded, with the ability to delete if required.
+* #9. Improve the front-end design.
+* #10. Keyword split and clicking will link to summary result on that file
+* #11 Bug Fixes
+* #12. Improve performance
+* #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 ## Acceptance Tests 
 ### Passed
 We have 8 user stories that are passed, as shown above, the completed user stories
