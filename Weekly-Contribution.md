@@ -69,7 +69,7 @@ Young Hyun (Andy) Jang (yjan021): analysed the keywords extracted from TextRazor
 Hao li Chen (hche767): Pair programming with Run on file content extraction of doc/docx and ppt/pptx format files.
 
 Run Qin (rqin005): Pair programming with Hao li Chen (hche767) on file content extraction of doc, docx and ppt format files
-## Week7 (Sprint 5)
+## Week7 (Sprint 5) - Term break
 Seung Ho (Brian) Lee (slee559): No work done due to part 4 preparation
 
 Nipoon Patel (npat759):  (Pair programmed with Suhan) part 4 presentations.
@@ -83,7 +83,7 @@ Joel Jeevan (ajee773):Pair programming with Kevin to get multiple file uploading
 Young Hyun (Andy) Jang (yjan021): Focused more on part4 as there was only 1 task assignment to me for a 2 week sprint.
 
 Hao li Chen (hche767): Using another library which is supported in Linux(server OS) to deal with DOCX and PPTX.
-## Week8 (Sprint 6)
+## Week8 (Sprint 6) - Term break
 Seung Ho (Brian) Lee (slee559): None due to Part 4 seminar
 
 Nipoon Patel (npat759): (Pair programmed with Suhan) Fixed dependency issues. 
@@ -110,7 +110,7 @@ Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): No contribution this sprint due to System's week.
+Joel Jeevan (ajee773): 
 
 Young Hyun (Andy) Jang (yjan021): 
 
@@ -128,7 +128,7 @@ Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
+Joel Jeevan (ajee773): 
 
 Young Hyun (Andy) Jang (yjan021): 
 
@@ -136,7 +136,7 @@ Hao li Chen (hche767):
 
 Run Qin (rqin005): 
 
-## Week11 (Sprint 9)
+## Week11 (Sprint 9) - System's week
 
 Seung Ho (Brian) Lee (slee559):
 
@@ -146,7 +146,7 @@ Kevin Lewis(klew844):
 
 Suhan Muppavaram(smup473):
 
-Joel Jeevan (ajee773): Helped with changing the summaries to be readable. Changing the responsiveness and other final touch ups with the front end.
+Joel Jeevan (ajee773): No contribution this sprint due to System's week.
 
 Young Hyun (Andy) Jang (yjan021): 
 
