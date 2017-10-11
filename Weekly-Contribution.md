@@ -106,7 +106,7 @@ Note* 50-50 contributions were made in pair programming practices.
 |Joel Jeevan (ajee773) | No contribution in this sprint due to System's week.|
 |Young Hyun (Andy) Jang (yjan021) | No contribution in this sprint due to System's week.| 
 |Hao li Chen (hche767) | Pair programming with Run modifying summary result format.|
-|Run Qin (rqin005) |Pair programming with Hao li. Improve usability and readability on the summary result page. Update our client. |
+|Run Qin (rqin005) |Pair programming with Hao li. Improve usability and readability on the summary result page.|
 
 ## Week12 (Sprint 10)
 |Name| Contribution|
