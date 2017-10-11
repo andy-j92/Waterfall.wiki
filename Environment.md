@@ -1,5 +1,6 @@
 ```
-The server requires Python 2.7.
+The server requires Python 2.7
+  - https://www.python.org/downloads/release/python-2713/
 ```
 
 ```
