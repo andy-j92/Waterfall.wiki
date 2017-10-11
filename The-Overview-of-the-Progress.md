@@ -25,6 +25,8 @@ We have 8 user stories that are passed, as shown above, the completed user stori
 We have 2 user stories that have failed to meet the story's specific requirements. There were some subtasks in these user stories which passed in the first iteration. However, there were others which failed and had to be tested again in the following iteration. These were tested again and have passed before the prototype was due.
 * #4. As a user, I want to be able to specify keywords to retrieve the information related to the keywords(from all uploaded files), so that I can reduce searching time.
 * #7 As a user, I want to be able to acquire summaries from PPT, PPTX, DOC, DOCX and PDF.
+### Not attempted
+* #13. As a user, I want to be able to use the application on my phone regardless of whether it is Android or IOS.
 ## Actual Velocity vs Estimated Velocity
 ![](https://github.com/andy-j92/Waterfall/blob/Prototype/Documents/burndownchart_prototype.png)
 ## Current Progress
